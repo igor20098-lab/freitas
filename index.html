@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freitas Instalações Hidráulicas — Orçamento</title>
+  <meta name="description" content="Freitas Instalações Hidráulicas — Hidráulica, aquecimento, gás e piscinas. Atendemos em todo o Brasil. Entre em contato para orçamento.">
+  <style>
+    :root {
+      --accent: #0b76ef;
+      --dark: #0b2435;
+      --muted: #6b7280;
+      background: #f7fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      margin: 0;
+      color: var(--dark);
+      background: #ffffff;
+    }
+    header {
+      background: linear-gradient(90deg, #ffffff, #f1f5f9);
+      padding: 28px 18px;
+      border-bottom: 1px solid #e6eef8;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 18px; }
+    .brand { display: flex; gap: 14px; align-items: center; }
+    .brand h1 { font-size: 20px; margin: 0; }
+    .hero { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 40px 0; }
+    .lead { font-size: 18px; line-height: 1.5; margin: 0; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(11,37,53,0.06);
+    }
+    .services { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .service { background: #f1f8ff; padding: 10px 14px; border-radius: 8px; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: 1fr 420px; gap: 24px; }
+    form .field { display: flex; flex-direction: column; margin-bottom: 12px; }
+    label { font-size: 13px; margin-bottom: 6px; color: #334155; }
+    input[type=text], input[type=email], textarea {
+      padding: 10px 12px;
+      border: 1px solid #e6eef8;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+    textarea { min-height: 120px; resize: vertical; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 0;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .meta { font-size: 14px; color: #475569; }
+    .contact-info { display: flex; flex-direction: column; gap: 10px; }
+    .info-item { display: flex; gap: 10px; align-items: center; }
+    .small { font-size: 13px; color: #64748b; }
+    footer { padding: 20px 0; text-align: center; color: #64748b; font-size: 13px; }
+
+    /* CARROSSEL */
+    .carousel-container {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      margin-top: 24px;
+    }
+    .carousel-slide {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+    .slide-item {
+      min-width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+    .slide-item img,
+    .slide-item video {
+      width: 100%;
+      height: 500px; /* altura padrão, ajuste se quiser */
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(11, 118, 239, 0.7);
+      border: none;
+      color: #fff;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 8px;
+      font-size: 18px;
+      z-index: 10;
+    }
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+    @media (min-width: 880px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr 380px; }
+    }
+    @media (max-width: 720px) {
+      .grid { grid-template-columns: 1fr; }
+      header { padding: 20px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div>
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="24" height="24" rx="6" fill="#0b76ef"/>
+          <path d="M7 14c1.5-3 5-6 7-7-1 3-3 6-6 8-1 0-1 0-1 0z" fill="#fff"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Freitas Instalações Hidráulicas</h1>
+        <div class="small">Rua João Cechinel, 593 — Pio Corrêa, Criciúma - SC • Atendemos em todo o Brasil</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <p class="lead">Somos especialistas em <strong>hidráulica, aquecimento, gás e piscinas</strong>. Projetos, manutenção e instalações residenciais e comerciais. Preencha o formulário ao lado ou use os contatos para solicitar um orçamento — retorno rápido.</p>
+        <div class="services">
+          <div class="service">Hidráulica</div>
+          <div class="service">Aquecimento</div>
+          <div class="service">Gás</div>
+          <div class="service">Piscinas</div>
+          <div class="service">Manutenção</div>
+          <div class="service">Projetos</div>
+        </div>
+      </div>
+
+      <!-- CARROSSEL -->
+      <div class="carousel-container card">
+        <button class="carousel-btn prev">&#10094;</button>
+        <div class="carousel-slide">
+          <div class="slide-item">
+            <video src="videos/freitas.mp4" autoplay muted loop playsinline></video>
+          </div>
+          <div class="slide-item">
+            <img src="trabalho2.jpg" alt="Trabalho 2">
+          </div>
+          <div class="slide-item">
+            <img src="trabalho3.jpg" alt="Trabalho 3">
+          </div>
+          <!-- Adicione mais vídeos ou imagens dentro de <div class="slide-item"> -->
+        </div>
+        <button class="carousel-btn next">&#10095;</button>
+      </div>
+
+      <div class="grid">
+        <div>
+          <div class="card">
+            <h3>Como funciona</h3>
+            <p class="meta">Descreva o serviço desejado, endereço e prazo — enviaremos uma estimativa inicial e agendaremos visita técnica, se necessário.</p>
+            <h4 style="margin-top:16px">Dicas para solicitar orçamento</h4>
+            <ul class="small">
+              <li>Envie fotos do local e do problema.</li>
+              <li>Informe medidas (quando houver).</li>
+              <li>Mencione qual o tipo de atendimento (residencial/comercial).</li>
+            </ul>
+          </div>
+
+          <div style="height:12px"></div>
+
+          <div class="card contact-info">
+            <div class="info-item"><strong>Endereço:</strong><span class="small">Rua João Cechinel, 593 — Pio Corrêa, Criciúma - SC</span></div>
+            <div class="info-item"><strong>E-mail:</strong><span class="small">ecommercefreitas02@gmail.com</span></div>
+            <div class="info-item"><strong>WhatsApp:</strong><span class="small">+55 48 99656-6997</span></div>
+            <div class="info-item"><a class="small" href="https://www.google.com/maps/place/Freitas+Instala%C3%A7%C3%B5es+Hidr%C3%A1ulicas/@-28.677376,-49.3615032,17z/data=!3m1!4b1!4m6!3m5!1s0x952179cd118e66e1:0xd6838005c64d9edb!8m2!3d-28.677376!4d-49.3615032!16s%2Fg%2F11yl3xfxx6?entry=ttu&g_ep=EgoyMDI1MTAxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Ver no Google Maps</a></div>
+          </div>
+        </div>
+
+        <aside>
+          <form id="contactForm" class="card" onsubmit="return handleSubmit(event)">
+            <h3>Peça seu orçamento</h3>
+            <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" type="text" required placeholder="Seu nome"></div>
+            <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" required placeholder="seu@exemplo.com"></div>
+            <div class="field"><label for="telefone">Telefone / WhatsApp</label><input id="telefone" name="telefone" type="text" required placeholder="+55 99 9 9999-9999"></div>
+            <div class="field"><label for="servico">Serviço desejado</label><input id="servico" name="servico" type="text" placeholder="Ex: Instalação de aquecedor a gás"></div>
+            <div class="field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" placeholder="Descreva o projeto e cole aqui o link das fotos (Drive, WhatsApp, etc.)" required></textarea></div>
+            <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
+              <button class="btn" type="submit">Enviar pedido</button>
+              <div class="small">ou envie para: <a id="mailtoLink" href="#">ecommercefreitas02@gmail.com</a></div>
+            </div>
+            <div id="status" class="small" style="margin-top:10px;color:#0b76ef;display:none"></div>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="ano"></span> Freitas Instalações Hidráulicas — Todos os direitos reservados
+  </footer>
+
+  <script>
+    const BUSINESS_EMAIL = 'ecommercefreitas02@gmail.com';
+    const WHATSAPP = '+5548996566997';
+
+    document.getElementById('ano').textContent = new Date().getFullYear();
+    document.getElementById('mailtoLink').href = 'mailto:' + BUSINESS_EMAIL;
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const telefone = document.getElementById('telefone').value.trim();
+      const servico = document.getElementById('servico').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+      const text = `Olá, quero um orçamento na Freitas Instalações Hidráulicas.%0A%0A` +
+                   `Nome: ${nome}%0A` +
+                   `E-mail: ${email}%0A` +
+                   `Telefone: ${telefone}%0A` +
+                   `Serviço: ${servico}%0A%0A` +
+                   `${mensagem}`;
+
+      const waLink = `https://wa.me/${WHATSAPP.replace(/\D/g,'')}?text=${text}`;
+      window.open(waLink, '_blank');
+
+      const status = document.getElementById('status');
+      status.style.display = 'block';
+      status.textContent = 'Seu pedido foi iniciado via WhatsApp. Caso prefira, envie também por e-mail.';
+      return false;
+    }
+
+    // CARROSSEL COM VÍDEO E IMAGEM
+    const slideContainer = document.querySelector('.carousel-slide');
+const slides = document.querySelectorAll('.slide-item');
+const prevBtn = document.querySelector('.prev');
+const nextBtn = document.querySelector('.next');
+let counter = 0;
+
+function updateSlide(){
+  slideContainer.style.transform = `translateX(-${counter * 100}%)`;
+}
+
+prevBtn.addEventListener('click', () => {
+  counter = (counter === 0) ? slides.length - 1 : counter - 1;
+  updateSlide();
+});
+
+nextBtn.addEventListener('click', () => {
+  counter = (counter === slides.length - 1) ? 0 : counter + 1;
+  updateSlide();
+});
+
+  </script>
+</body>
+</html>
